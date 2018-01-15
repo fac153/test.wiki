@@ -20,4 +20,4 @@ Table Header 1 | Table Header 2
 One | Two
 Three | Four
 
-![FIRST PowerUp](/images/FIRST-FRC18-PowerUp-OneLine.png)
+[[/image/FIRST-FRC18-PowerUp-OneLine.png|FIRST PowerUP]]
