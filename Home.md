@@ -1,3 +1,5 @@
+![PowerUp](images/PowerUp.png)
+
 # Sample Header 1
 ## Sample Header 2
 ### Sample Header 3
@@ -20,4 +22,3 @@ Table Header 1 | Table Header 2
 One | Two
 Three | Four
 
-![PowerUp](images/PowerUp.png)
