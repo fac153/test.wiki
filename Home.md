@@ -20,3 +20,4 @@ Table Header 1 | Table Header 2
 One | Two
 Three | Four
 
+![PowerUp](images/PowerUp.png)
